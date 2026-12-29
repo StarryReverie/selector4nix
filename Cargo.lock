@@ -1811,6 +1811,7 @@ dependencies = [
 name = "selector4nix-workspace-hack"
 version = "0.0.0"
 dependencies = [
+ "base64",
  "form_urlencoded",
  "futures-channel",
  "futures-core",
