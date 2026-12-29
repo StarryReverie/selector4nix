@@ -20,6 +20,7 @@ publish = false
 
 ### BEGIN HAKARI SECTION
 [dependencies]
+base64 = { version = "0.23" }
 form_urlencoded = { version = "1" }
 futures-channel = { version = "0.3", features = ["sink"] }
 futures-core = { version = "0.3" }
